@@ -1,0 +1,101 @@
+deepace/study_deepace_tar_treat1_int1:
+  hidden_size_lstm: 22
+  hidden_size_body: 11
+  hidden_size_head: 11
+  lr: 0.0001399240072817673
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_tar_treat1_int2:
+  hidden_size_lstm: 33
+  hidden_size_body: 22
+  hidden_size_head: 44
+  lr: 0.00012655256742553843
+  batch_size: 64
+  dropout: 0.3
+deepace/study_deepace_tar_treat2_int1:
+  hidden_size_lstm: 22
+  hidden_size_body: 44
+  hidden_size_head: 11
+  lr: 0.0001897174680063999
+  batch_size: 64
+  dropout: 0.3
+deepace/study_deepace_tar_treat2_int2:
+  hidden_size_lstm: 11
+  hidden_size_body: 22
+  hidden_size_head: 44
+  lr: 0.00010001970871605168
+  batch_size: 64
+  dropout: 0.2
+deepace/study_deepace_tar_treat3_int1:
+  hidden_size_lstm: 22
+  hidden_size_body: 11
+  hidden_size_head: 11
+  lr: 0.0001399240072817673
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_tar_treat3_int2:
+  hidden_size_lstm: 33
+  hidden_size_body: 22
+  hidden_size_head: 44
+  lr: 0.00012655256742553843
+  batch_size: 64
+  dropout: 0.3
+study_crn_dec:
+  hidden_size_lstm: 11
+  hidden_size_body: 11
+  hidden_size_head: 44
+  lr: 0.0007715927466810865
+  batch_size: 64
+  dropout: 0.1
+study_crn_enc:
+  hidden_size_lstm: 22
+  hidden_size_body: 33
+  hidden_size_head: 11
+  lr: 0.0009825571431375014
+  batch_size: 64
+  dropout: 0
+study_dragonnet:
+  hidden_size_body: 179
+  hidden_size_head: 179
+  lr: 0.00012277810596213884
+  batch_size: 128
+  dropout: 0.2
+study_gnet:
+  hidden_size_lstm: 33
+  hidden_size_lstm2: 44
+  lr: 0.0008805611859801132
+  batch_size: 64
+  dropout: 0
+study_lstm_fact:
+  hidden_size_lstm: 33
+  lr: 0.0009807241708953219
+  batch_size: 64
+  dropout: 0.3
+study_rmsn_dec:
+  hidden_size_lstm: 44
+  hidden_size: 44
+  lr: 0.0005110498563926291
+  batch_size: 64
+  dropout: 0
+study_rmsn_enc:
+  hidden_size_lstm: 11
+  hidden_size: 33
+  lr: 0.00012004678658674203
+  batch_size: 128
+  dropout: 0.2
+study_rmsn_prop_denom:
+  hidden_size_lstm: 44
+  lr: 0.0007369386634065735
+  batch_size: 64
+  dropout: 0
+study_rmsn_prop_nom:
+  hidden_size_lstm: 33
+  lr: 0.0009410028114303766
+  batch_size: 64
+  dropout: 0
+study_tarnet:
+  hidden_size_body: 89
+  hidden_size_head: 89
+  lr: 0.00010099534625016276
+  batch_size: 64
+  dropout: 0.2

@@ -1,0 +1,143 @@
+deepace/study_deepace_tar_treat1_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 28
+  hidden_size_head: 14
+  lr: 0.0009469085354617415
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_tar_treat1_int2:
+  hidden_size_lstm: 14
+  hidden_size_body: 14
+  hidden_size_head: 21
+  lr: 0.000835549779869104
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_tar_treat2_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 21
+  hidden_size_head: 14
+  lr: 0.0007034797101040285
+  batch_size: 64
+  dropout: 0.2
+deepace/study_deepace_tar_treat2_int2:
+  hidden_size_lstm: 28
+  hidden_size_body: 14
+  hidden_size_head: 28
+  lr: 0.0005938943359917213
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_tar_treat3_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 21
+  hidden_size_head: 14
+  lr: 0.0005147585772708544
+  batch_size: 64
+  dropout: 0.2
+deepace/study_deepace_tar_treat3_int2:
+  hidden_size_lstm: 28
+  hidden_size_body: 14
+  hidden_size_head: 21
+  lr: 0.0006035770632127551
+  batch_size: 64
+  dropout: 0
+deepace/study_deepace_treat1_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 28
+  hidden_size_head: 14
+  lr: 0.0009469085354617415
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_treat1_int2:
+  hidden_size_lstm: 14
+  hidden_size_body: 14
+  hidden_size_head: 21
+  lr: 0.000835549779869104
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_treat2_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 21
+  hidden_size_head: 14
+  lr: 0.0007034797101040285
+  batch_size: 64
+  dropout: 0.2
+deepace/study_deepace_treat2_int2:
+  hidden_size_lstm: 28
+  hidden_size_body: 14
+  hidden_size_head: 28
+  lr: 0.0005938943359917213
+  batch_size: 64
+  dropout: 0.1
+deepace/study_deepace_treat3_int1:
+  hidden_size_lstm: 28
+  hidden_size_body: 21
+  hidden_size_head: 14
+  lr: 0.0005147585772708544
+  batch_size: 64
+  dropout: 0.2
+deepace/study_deepace_treat3_int2:
+  hidden_size_lstm: 28
+  hidden_size_body: 14
+  hidden_size_head: 21
+  lr: 0.0006035770632127551
+  batch_size: 64
+  dropout: 0
+study_crn_dec:
+  hidden_size_lstm: 7
+  hidden_size_body: 7
+  hidden_size_head: 28
+  lr: 0.0007360682984885453
+  batch_size: 64
+  dropout: 0.1
+study_crn_enc:
+  hidden_size_lstm: 28
+  hidden_size_body: 14
+  hidden_size_head: 28
+  lr: 0.0007744049971917301
+  batch_size: 64
+  dropout: 0
+study_dragonnet:
+  hidden_size_body: 59
+  hidden_size_head: 238
+  lr: 0.00010094152371112348
+  batch_size: 128
+  dropout: 0.1
+study_gnet:
+  hidden_size_lstm: 21
+  hidden_size_lstm2: 28
+  lr: 0.0009972812589923137
+  batch_size: 64
+  dropout: 0
+study_lstm_fact:
+  hidden_size_lstm: 21
+  lr: 0.0008001639631045477
+  batch_size: 64
+  dropout: 0
+study_rmsn_dec:
+  hidden_size_lstm: 28
+  hidden_size: 28
+  lr: 0.0008415554285323802
+  batch_size: 64
+  dropout: 0
+study_rmsn_enc:
+  hidden_size_lstm: 28
+  hidden_size: 7
+  lr: 0.0009443946789402629
+  batch_size: 64
+  dropout: 0
+study_rmsn_prop_denom:
+  hidden_size_lstm: 21
+  lr: 0.000546359768668515
+  batch_size: 128
+  dropout: 0.2
+study_rmsn_prop_nom:
+  hidden_size_lstm: 21
+  lr: 0.000980953543660337
+  batch_size: 64
+  dropout: 0
+study_tarnet:
+  hidden_size_body: 238
+  hidden_size_head: 238
+  lr: 0.0002267949058703586
+  batch_size: 128
+  dropout: 0.1
