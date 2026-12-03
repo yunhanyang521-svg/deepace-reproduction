@@ -7,7 +7,7 @@ import torch
 
 from experiments.data_pipeline import interventions, simulate_synthetic, standardize_data
 from experiments.settings import RESULT_DIR, load_config, load_hyperparameters
-from experiments.train_deepace import train_deepace
+from models.train_deepace import train_deepace
 
 
 def set_seeds(seed):
