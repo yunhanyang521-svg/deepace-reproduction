@@ -31,7 +31,7 @@ python -m experiments.run_mimic --treat 1 --method deepace_tar --repetitions 1
 
 Use `--treat 2` or `--treat 3` to select other intervention schedules. Use `--method deepace` for the run without targeting. Omit `--repetitions` to use the count in the experiment YAML. Both variants use the same tuned hyperparameters as the previous experiments.
 
-- `models/` and `experiments/train_deepace.py` contain the project's model and training loop.
+- `models/` contain the project's model and training loop.
 - `experiments/data_pipeline.py` implements the data and intervention protocols and standardizes the input.
 - `experiments/config/{sim,mimic}/` contains the experiment settings. `configs/hyperparameters/` contains the tuned settings exported from the original Optuna studies. The runners load these YAML files directly.
 - `results/` contains all 18 completed CSVs. New main-experiment runs write to `results/reproduced/`.
