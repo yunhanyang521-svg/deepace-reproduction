@@ -54,4 +54,4 @@ For a check that runs entirely within this project, use `python -m unittest test
 
 ## Sources
 
-The model and experiment code was developed with AI assistance while consulting [Dennis Frauen's DeepACE implementation](https://github.com/DennisFrauen/DeepACE). The project's data protocols, configuration and tuned values follow the original experiments. The archived baseline CSVs were generated with the original baseline implementation.
+The model and experiment code was developed consulting [Dennis Frauen's DeepACE implementation](https://github.com/DennisFrauen/DeepACE). The project's data protocols, configuration and tuned values follow the original experiments. The archived baseline CSVs were generated with the original baseline implementation.
