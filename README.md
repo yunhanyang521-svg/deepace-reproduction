@@ -2,6 +2,8 @@
 
 This project reproduces the DeepACE model experiments for *Estimating average causal effects from patient trajectories*. It includes the project's PyTorch model and training loop, a local implementation of the synthetic and semi-synthetic data protocols, and the previously completed results. The two main experiments run with the files in this project and require no path to the original author's repository.
 
+See the [reproduction report](DeepACE_Module_Output_Comparison.md) for the implementation details, module checks, and comparisons with Tables 2 and 3 of the paper.
+
 ## Setup
 
 Use Python 3.9. From the project root, create an environment and install the pinned packages:
@@ -31,7 +33,7 @@ python -m experiments.run_mimic --treat 1 --method deepace_tar --repetitions 1
 
 Use `--treat 2` or `--treat 3` to select other intervention schedules. Use `--method deepace` for the run without targeting. Omit `--repetitions` to use the count in the experiment YAML. Both variants use the same tuned hyperparameters as the previous experiments.
 
-- `models/` contain the project's model and training loop.
+- `models/` contains the model and the training loop in `models/train_deepace.py`.
 - `experiments/data_pipeline.py` implements the data and intervention protocols and standardizes the input.
 - `experiments/config/{sim,mimic}/` contains the experiment settings. `configs/hyperparameters/` contains the tuned settings exported from the original Optuna studies. The runners load these YAML files directly.
 - `results/` contains all 18 completed CSVs. New main-experiment runs write to `results/reproduced/`.
@@ -49,8 +51,6 @@ python -m tests.test_training "$AUTHOR_ROOT"
 ```
 
 Use `--dataset mimic` for the MIMIC baseline. The original baseline runner writes directly to `results/baseline_<dataset>_treat<setting>_rep5.csv`, replacing the archived CSV for that combination if it exists. SNM can return missing estimates when its solver encounters a singular matrix.
-
-For a check that runs entirely within this project, use `python -m unittest tests.test_standalone`.
 
 ## Sources
 

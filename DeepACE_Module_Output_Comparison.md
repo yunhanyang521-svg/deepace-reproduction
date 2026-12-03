@@ -2,6 +2,14 @@
 
 This reproduction covers the synthetic experiment in Table 2 and the MIMIC-III semi-synthetic experiment in Table 3. Both include three treatment setups, the targeted DeepACE model, its ablation, and the nine published baselines. The real-world low-back-pain case study is outside the scope of this reproduction.
 
+## Implementation and Code Structure
+
+- [`models/encoder.py`](models/encoder.py) and [`models/heads.py`](models/heads.py) separate the variational LSTM, outcome heads, and propensity heads into PyTorch modules. The authors' model keeps the layers for the time-specific heads in parallel lists.
+- [`models/deepace.py`](models/deepace.py) implements the counterfactual forward pass, targeting update, and recursive loss. [`models/train_deepace.py`](models/train_deepace.py) uses explicit PyTorch minibatch, Adam, and validation steps in place of the authors' Lightning trainer.
+- [`experiments/data_pipeline.py`](experiments/data_pipeline.py) implements the synthetic trajectories, MIMIC covariate loading and semi-synthetic outcomes, and standardization. Both main runners read local YAML configurations and exported tuned parameters. The [baseline runner](experiments/run_baselines.py) invokes the authors' baseline implementations in a local checkout.
+
+On matched test inputs, the network, forward/loss, and training-update scripts all passed against the authors' implementation. The largest absolute forward-output or loss difference was approximately `1.19e-7`. These checks used generated test tensors.
+
 ## Experimental Results Comparison
 
 The metric is absolute ACE estimation error, `|estimated ACE − true ACE|`, so lower values are better. Each cell shows **published mean ± SD → local mean ± SD**. Published values retain the paper’s two-decimal precision. The local DeepACE and ablation results use the sample standard deviation across five recorded repetitions. Baseline mean and SD come from the saved baseline summaries. The six local SNMM summaries each have a mean but no SD, consistent with one valid estimate per five scheduled runs. An unavailable SD is shown as `NA`.
